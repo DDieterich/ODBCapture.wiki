@@ -24,7 +24,7 @@
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
-[Z0015.md](Z0015) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | grbtst RAS_Admin_ODBCTEST.racl Missing from GRAB_SCRIPTS.all_scripts
+[Z0015.md](Z0015) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | grbtst "xs_principal" Users Missing from RAS_Admin_ODBCTEST.racl
 [Z0014.md](Z0014) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | grbtst Wallet (WACL) is Missing from GRAB_SCRIPTS.all_scripts
 [Z0013.md](Z0013) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | DISTINCT is required instead of GROUP BY
 [Z0012.md](Z0012) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | DBMS_METADATA get_ddl ORGANIZATION INDEX NOCOMPRESS
