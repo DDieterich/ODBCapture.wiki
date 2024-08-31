@@ -7,10 +7,10 @@ This wiki is for developer information.  User information can be found at https:
 * [New Issue Template](Z-Issue-Template)
 
 ### References
-* [Main01 ER Diagram (PDF)](Main01.pdf)
-* [Core Call Tree Diagrams](Core_Call_Tree_Diagrams.pdf)
-* [JUnit_XML_Format.md](JUnit_XML_Format.md)
-* [RAS_DBA_Columns.ods](RAS_DBA_Columns.ods)
+* [Main01 ER Diagram (PDF)](docs/Main01.pdf)
+* [Core Call Tree Diagrams](docs/Core_Call_Tree_Diagrams.pdf)
+* [JUnit_XML_Format.md](docs/JUnit_XML_Format.md)
+* [RAS_DBA_Columns.ods](docs/RAS_DBA_Columns.ods)
 
 ### Not Implemented:
 * OLAP - Just because (OLTP focus)
