@@ -3,6 +3,12 @@ Welcome to the ODBCapture wiki!
 * [Issues Summary](Z-Issues-Summary)
 * [New Issue Template](Z-Issue-Template)
 
+### References
+* [Main01 ER Diagram (PDF)](Main01.pdf)
+* [Core Call Tree Diagrams](Core_Call_Tree_Diagrams.pdf)
+* [JUnit_XML_Format.md](JUnit_XML_Format.md)
+* [RAS_DBA_Columns.ods](RAS_DBA_Columns.ods)
+
 ### Not Implemented:
 * OLAP - Just because (OLTP focus)
 * Workspace Manager - Version Control for Data Stays in the Database, not for Source Control.
