@@ -7,6 +7,7 @@ This wiki is for developer information.  User information can be found at https:
 * [New Issue Template](Z-Issue-Template)
 
 ### References
+* [Create New Releases](create-releases)
 * [Main01 ER Diagram (PDF)](docs/Main01.pdf)
 * [Core Call Tree Diagrams](docs/Core_Call_Tree_Diagrams.pdf)
 * [JUnit_XML_Format](JUnit_XML_Format)
