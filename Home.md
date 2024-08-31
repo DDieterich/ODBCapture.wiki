@@ -1,5 +1,8 @@
 Welcome to the ODBCapture wiki!
 
+This wiki is for developer information.  User information can be found at https://odbcapture.org/.
+
+### Issues are tracked in this wiki:
 * [Issues Summary](Z-Issues-Summary)
 * [New Issue Template](Z-Issue-Template)
 
