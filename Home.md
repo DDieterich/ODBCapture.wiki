@@ -9,7 +9,7 @@ This wiki is for developer information.  User information can be found at https:
 ### References
 * [Create New Releases](Create-Releases)
 * [Main01 ER Diagram (PDF)](docs/Main01.pdf)
-* [Core Call Tree Diagrams (PDF)](docs/Call_Tree_Diagrams.pdf)
+* [Call Tree Diagrams (PDF)](docs/Call_Tree_Diagrams.pdf)
 * [JUnit_XML_Format](JUnit_XML_Format)
 * [RAS_DBA_Columns.ods](docs/RAS_DBA_Columns.ods)
 
