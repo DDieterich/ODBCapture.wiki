@@ -1,25 +1,25 @@
 ## Statuses
 * **[OPEN](Z-Issues-Summary#OPEN-issues)** - 15
-* **[CLOSED](Z-Issues-Summary#CLOSED-issues)** - 11
+* **[CLOSED](Z-Issues-Summary#CLOSED-issues)** - 12
 * **[BACKLOG](Z-Issues-Summary#BACKLOG-issues)** - 3
 
-**Total Statuses:** 29
+**Total Statuses:** 30
 
 ## Assignments
-* **DDIETERICH** - 27
+* **DDIETERICH** - 28
 * **(null A)** - 2
 
-**Total Assignments:** 29
+**Total Assignments:** 30
 
 ## Milestones
-* **(null M)** - 29
+* **(null M)** - 30
 
-**Total Milestones:** 29
+**Total Milestones:** 30
 
 ## Labels
-* **(null L)** - 29
+* **(null L)** - 30
 
-**Total Labels:** 29
+**Total Labels:** 30
 
 ## OPEN Issues
 
@@ -50,6 +50,7 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
+[Z0030.md](Z0030) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | XDB Schema Capture Not Implemented
 [Z0028.md](Z0028) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Semi-Colon Not Working for Object Type Column Data
 [Z0027.md](Z0027) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Invalid Types and Views from Sample Schema
 [Z0026.md](Z0026) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Can't Capture User Defined Type Data
@@ -59,13 +60,13 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 [Z0020.md](Z0020) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Object View OID Types Errors
 [Z0019.md](Z0019) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Add FileName RegExp Filter to FH2.show_file
 [Z0018.md](Z0018) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | grpdat incorrectly set in DLOAD_CONF.csv
-[Z0017.md](Z0017) | DDIETERICH     | (null M)  | 0E  | 100 | (null L)  | grbtst RAS System Grants Missing from GRAB_SCRIPTS.all_scripts
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
+[Z0017.md](Z0017) | DDIETERICH     | (null M)  | 0E  | 100 | (null L)  | grbtst RAS System Grants Missing from GRAB_SCRIPTS.all_scripts
 [Z0016.md](Z0016) | DDIETERICH     | (null M)  | 0E  | 100 | (null L)  | grbtsdo/COLA_SPATIAL_IDX.tidx Missing from GRAB_SCRIPTS.all_scripts
 
-**Total CLOSED Issues:** 11
+**Total CLOSED Issues:** 12
 
 ## BACKLOG Issues
 
@@ -78,5 +79,5 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 **Total BACKLOG Issues:** 3
 
 
-**Grand Total Issues:** 29
+**Grand Total Issues:** 30
 
