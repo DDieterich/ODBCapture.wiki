@@ -20,5 +20,4 @@ This wiki is for developer information.  User information can be found at https:
 * APEX - Maintained by APEX Export/Import.
 * Enterprise Manager - No impact on source code.
 * ORD - Multimedia/DICOM deprecated.
-* XDB - Not a separate module/option.
 * XDB Repository - Deprecated.
