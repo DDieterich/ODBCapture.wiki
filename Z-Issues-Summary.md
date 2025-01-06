@@ -1,30 +1,31 @@
 ## Statuses
-* **[OPEN](Z-Issues-Summary#OPEN-issues)** - 15
+* **[OPEN](Z-Issues-Summary#OPEN-issues)** - 16
 * **[CLOSED](Z-Issues-Summary#CLOSED-issues)** - 12
 * **[BACKLOG](Z-Issues-Summary#BACKLOG-issues)** - 3
 
-**Total Statuses:** 30
+**Total Statuses:** 31
 
 ## Assignments
-* **DDIETERICH** - 28
+* **DDIETERICH** - 29
 * **(null A)** - 2
 
-**Total Assignments:** 30
+**Total Assignments:** 31
 
 ## Milestones
-* **(null M)** - 30
+* **(null M)** - 31
 
-**Total Milestones:** 30
+**Total Milestones:** 31
 
 ## Labels
-* **(null L)** - 30
+* **(null L)** - 31
 
-**Total Labels:** 30
+**Total Labels:** 31
 
 ## OPEN Issues
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
+[Z0031.md](Z0031) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | XDB Repository Deprecated
 [Z0015.md](Z0015) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | grbtst "xs_principal" Users Missing from RAS_Admin_ODBCTEST.racl
 [Z0014.md](Z0014) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | grbtst Wallet (WACL) is Missing from GRAB_SCRIPTS.all_scripts
 [Z0013.md](Z0013) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | DISTINCT is required instead of GROUP BY
@@ -34,17 +35,17 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 [Z0009.md](Z0009) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Implement Data Vault
 [Z0008.md](Z0008) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Implement Library Element
 [Z0007.md](Z0007) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Implement Addition Real Application Security Components
-[Z0006.md](Z0006) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Add Virtual Private Database
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
+[Z0006.md](Z0006) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Add Virtual Private Database
 [Z0005.md](Z0005) | DDIETERICH     | (null M)  | 0E  | 100 | (null L)  | Confirm Oracle Spatial/Locator/Graph/Multimedia Datatype
 [Z0004.md](Z0004) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Add Oracle Text Exports
 [Z0003.md](Z0003) | (null A)       | (null M)  | 0E  | 0P  | (null L)  | Need GUI
 [Z0002.md](Z0002) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Change Captured Sequences to START WITH 1
 [Z0001.md](Z0001) | (null A)       | (null M)  | 0E  | 0P  | (null L)  | Add Edition Based Redefinition Objects
 
-**Total OPEN Issues:** 15
+**Total OPEN Issues:** 16
 
 ## CLOSED Issues
 
@@ -79,5 +80,5 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 **Total BACKLOG Issues:** 3
 
 
-**Grand Total Issues:** 30
+**Grand Total Issues:** 31
 
