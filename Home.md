@@ -14,10 +14,8 @@ This wiki is for developer information.  User information can be found at https:
 * [RAS_DBA_Columns.ods](docs/RAS_DBA_Columns.ods)
 
 ### Not Implemented:
-* OLAP - Just because (OLTP focus)
+* OLAP - Initial project focused on OLTP
 * Workspace Manager - Version Control for Data Stays in the Database, not for Source Control.
 * RAC - Shouldn't impact source code.
 * APEX - Maintained by APEX Export/Import.
 * Enterprise Manager - No impact on source code.
-* ORD - Multimedia/DICOM deprecated.
-* XDB Repository - Deprecated.
