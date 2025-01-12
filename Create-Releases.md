@@ -1,42 +1,55 @@
 
 ### Create a new release
 
-1. Complete all merges to "main" branch.
+1. Complete all merges.
 2. Review/Update folders.
-    * builds
-    * apex
-    * docs
-3. Create "diff" folder (ex. diff/V1.0)
-    * Upgrade from (ex. diff/V1.0/Upgrade_from_V0.0)
-    * Downgrade to (ex. diff/V1.0/Downgrade_to_V0.0)
-5. Create Release Notes (ex. diff/V1.0/Release_Notes.txt).
-    ```
-    ## V1.0 Release Notes
-    
-    ### Overview:
-    
-    ### Details:
-    ```
-6. Generate Release Notes Content
-    ```
-    git fetch --all
-    git log V0.0..main --pretty=format:"%s" | sort -u
-    ```
-7. Review/Update/Test "diff" folder contents.
-    ```
-    git diff --name-only V0.0..main | grep -Ev '^builds/.*/.*(log|xml)$'
-    git diff -w V0.0..main <file-name>
-    ```
-8.  Zip the following files/folders from "main" branch (ex. "ODBCapture_V1.0.zip").
+    * builds - Newly successful log files for all deployments.
+    * docs - Complete review.
+3. Update Version in Source Code
+    * "odbcapture_version" PL/SQL function.
+        ```
+        sed -i "1,\$s/^   return ['].*['][;]\$/   return 'V1.0';/1" "grbsrc/ODBCAPTURE/GET_VERSION.func"
+        ```
+    * "odbcapture_installation_logs.ctl" files in each of the Build Type Folders.
+        ```
+        sed -i '1,$s/ CONSTANT ".*"\$/ CONSTANT "V1.0"/1' "grb*/odbcapture_installation_logs.ctl"
+        ```
+4. Create Release Notes (ex. diff/V1.0/Release_Notes.txt).
+    * Release Notes Format:
+        ```
+        # V1.0 Release Notes
+        
+        ## Overview:
+        
+        ## Upgrade Procedure
+        
+        ## Downgrade Procedure
+        ```
+    * Generate Overview
+        ```
+        git fetch --all
+        git log V0.0..main --pretty=format:"%s" | sort -u
+        ```
+    * Add Procedures
+5. Create "diff" Scripts
+    * Create Sub-Folders
+        * Upgrade from (ex. diff/V1.0/Upgrade_from_V0.0)
+        * Downgrade to (ex. diff/V1.0/Downgrade_to_V0.0)
+    * diff script details
+        ```
+        git diff --name-only V0.0..main | grep -Ev '^builds/.*/.*(log|xml)$'
+        git diff -w V0.0..main <file-name>
+        ```
+    * Test diff scripts
+6.  Zip the following files/folders from "main" branch (ex. "ODBCapture_V1.0.zip").
     * grb_linked_install_scripts/
-    * grbdat/
     * grbjava/
     * grbras/
     * grbsdo/
     * grbsrc/
     * grbxrep/
     * README.md
-9. Go to https://github.com/DDieterich/ODBCapture.
+7.  Go to https://github.com/DDieterich/ODBCapture.
     1. Under Releases on the right, click "Create a new release".
     2. Create a New Tag (ex. "V1.0").
     3. Confirm Target is "Main".
