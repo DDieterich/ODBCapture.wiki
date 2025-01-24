@@ -35,19 +35,21 @@
 5. Update Version in Source Code
     * "odbcapture_version" PL/SQL function.
         ```
-        sed -i "1,\$s/^   return ['].*['][;]\$/   return 'V1.0';/1" "grbsrc/ODBCAPTURE/GET_VERSION.func"
+        sed -i "1,\$s/^   return ['].*['][;]\$/   return 'V1.0';/1" "grbsrc/ODBCAPTURE/ODBCAPTURE_VERSION.func"
         ```
     * "odbcapture_installation_logs.ctl" files in each of the Build Type Folders.
         ```
-        sed -i '1,$s/ CONSTANT ".*"\$/ CONSTANT "V1.0"/1' "grb*/odbcapture_installation_logs.ctl"
+        sed -i '1,$s/ CONSTANT ".*"/ CONSTANT "V1.0"/1' grb*/odbcapture_installation_logs.ctl
         ```
 6.  Zip the following files/folders from "main" branch (ex. "ODBCapture_V1.0.zip").
+    * diffs/
     * grb_linked_install_scripts/
     * grbjava/
     * grbras/
     * grbsdo/
     * grbsrc/
     * grbxrep/
+    * LICENSE
     * README.md
 7.  Go to https://github.com/DDieterich/ODBCapture.
     1. Under Releases on the right, click "Create a new release".
