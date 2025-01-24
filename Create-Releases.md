@@ -5,16 +5,7 @@
 2. Review/Update folders.
     * builds - Newly successful log files for all deployments.
     * docs - Complete review.
-3. Update Version in Source Code
-    * "odbcapture_version" PL/SQL function.
-        ```
-        sed -i "1,\$s/^   return ['].*['][;]\$/   return 'V1.0';/1" "grbsrc/ODBCAPTURE/GET_VERSION.func"
-        ```
-    * "odbcapture_installation_logs.ctl" files in each of the Build Type Folders.
-        ```
-        sed -i '1,$s/ CONSTANT ".*"\$/ CONSTANT "V1.0"/1' "grb*/odbcapture_installation_logs.ctl"
-        ```
-4. Create Release Notes (ex. diff/V1.0/Release_Notes.txt).
+3. Create Release Notes (ex. diff/V1.0/Release_Notes.txt).
     * Release Notes Format:
         ```
         # V1.0 Release Notes
@@ -31,7 +22,7 @@
         git log V0.0..main --pretty=format:"%s" | sort -u
         ```
     * Add Procedures
-5. Create "diff" Scripts
+4. Create "diff" Scripts
     * Create Sub-Folders
         * Upgrade from (ex. diff/V1.0/Upgrade_from_V0.0)
         * Downgrade to (ex. diff/V1.0/Downgrade_to_V0.0)
@@ -41,6 +32,15 @@
         git diff -w V0.0..main <file-name>
         ```
     * Test diff scripts
+5. Update Version in Source Code
+    * "odbcapture_version" PL/SQL function.
+        ```
+        sed -i "1,\$s/^   return ['].*['][;]\$/   return 'V1.0';/1" "grbsrc/ODBCAPTURE/GET_VERSION.func"
+        ```
+    * "odbcapture_installation_logs.ctl" files in each of the Build Type Folders.
+        ```
+        sed -i '1,$s/ CONSTANT ".*"\$/ CONSTANT "V1.0"/1' "grb*/odbcapture_installation_logs.ctl"
+        ```
 6.  Zip the following files/folders from "main" branch (ex. "ODBCapture_V1.0.zip").
     * grb_linked_install_scripts/
     * grbjava/
