@@ -1,30 +1,31 @@
 ## Statuses
-* **[OPEN](Z-Issues-Summary#OPEN-issues)** - 14
+* **[OPEN](Z-Issues-Summary#OPEN-issues)** - 15
 * **[CLOSED](Z-Issues-Summary#CLOSED-issues)** - 16
 * **[BACKLOG](Z-Issues-Summary#BACKLOG-issues)** - 3
 
-**Total Statuses:** 33
+**Total Statuses:** 34
 
 ## Assignments
-* **DDIETERICH** - 31
+* **DDIETERICH** - 32
 * **(null A)** - 2
 
-**Total Assignments:** 33
+**Total Assignments:** 34
 
 ## Milestones
-* **(null M)** - 33
+* **(null M)** - 34
 
-**Total Milestones:** 33
+**Total Milestones:** 34
 
 ## Labels
-* **(null L)** - 33
+* **(null L)** - 34
 
-**Total Labels:** 33
+**Total Labels:** 34
 
 ## OPEN Issues
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
+[Z0034.md](Z0034) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | UNISTR Buffer too small for CLOB to CHAR or BLOB to RAW conversion
 [Z0015.md](Z0015) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | grbtst "xs_principal" Users Missing from RAS_Admin_ODBCTEST.racl
 [Z0014.md](Z0014) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | grbtst Wallet (WACL) is Missing from GRAB_SCRIPTS.all_scripts
 [Z0012.md](Z0012) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | DBMS_METADATA get_ddl ORGANIZATION INDEX NOCOMPRESS
@@ -34,16 +35,16 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 [Z0008.md](Z0008) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Implement Library Element
 [Z0007.md](Z0007) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Implement Addition Real Application Security Components
 [Z0006.md](Z0006) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Add Virtual Private Database
-[Z0005.md](Z0005) | DDIETERICH     | (null M)  | 0E  | 100 | (null L)  | Confirm Oracle Spatial/Locator/Graph/Multimedia Datatype
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
+[Z0005.md](Z0005) | DDIETERICH     | (null M)  | 0E  | 100 | (null L)  | Confirm Oracle Spatial/Locator/Graph/Multimedia Datatype
 [Z0004.md](Z0004) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Add Oracle Text Exports
 [Z0003.md](Z0003) | (null A)       | (null M)  | 0E  | 0P  | (null L)  | Need GUI
 [Z0002.md](Z0002) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Change Captured Sequences to START WITH 1
 [Z0001.md](Z0001) | (null A)       | (null M)  | 0E  | 0P  | (null L)  | Add Edition Based Redefinition Objects
 
-**Total OPEN Issues:** 14
+**Total OPEN Issues:** 15
 
 ## CLOSED Issues
 
@@ -82,5 +83,5 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 **Total BACKLOG Issues:** 3
 
 
-**Grand Total Issues:** 33
+**Grand Total Issues:** 34
 
